@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-agent-demos",
+  "version": "1.0.0",
+  "description": "OpenClaw sales demo agents — 3 production-ready templates",
+  "scripts": {
+    "t1": "tsx template-1-lead-qualification/agent.ts",
+    "t2": "tsx template-2-customer-onboarding/agent.ts",
+    "t3": "tsx template-3-support-escalation/agent.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@octokit/rest": "^21.0.2",
+    "@slack/web-api": "^7.7.0",
+    "@supabase/supabase-js": "^2.46.1",
+    "express": "^4.21.1",
+    "resend": "^4.0.0",
+    "stripe": "^17.4.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
